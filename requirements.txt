@@ -1,0 +1,16 @@
+# same library versions as the mid-sem environment
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+jupyterlab==4.6.4
+ipykernel==7.4.0
+nbclient==0.11.0
+
+# step 7 (neural network) only. PyTorch with CUDA comes from PyTorch's own index, see the README:
+#   uv pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+skorch==1.4.0
+
+# Modeling/experimentation.ipynb only: frozen pretrained sentence encoder (downloads all-MiniLM-L6-v2, about 90 MB)
+sentence-transformers==6.3.0
